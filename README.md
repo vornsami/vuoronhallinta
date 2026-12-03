@@ -1,16 +1,29 @@
-# React + Vite
+# Vuoronhallinta
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Tämä on selaimessa toimiva vuorojenhallintajärjestelmän demo, joka auttaa työnjohtoa hallinnoimaan työntekijöiden vuoroja ja lomia.
+Selaimesta demoa voi katsella täältä: https://vornsami.github.io/vuoronhallinta/
 
-Currently, two official plugins are available:
+Sovellus mahdollistaa vuorojen luomisen, työntekijöiden lisäämisen, sekä asettaa annetut vuorot kalenteriin. Suunnittelussa pyrin keskittymään käytettävyyteen.
+Vuorot, kohteet ja sijainnit ovat helposti käsiteltävissä korteissa, jotka kuitenkin antavat paljon informaatiota käyttäjälle. 
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Demosta puuttuu tiettyjä kriittisiä ominaisuuksia oikeasti toiminnalliseen sovellukseen, jotka tulisi kehittää seuraavaksi. Tärkein lienee sivun backend ja tietokantayhteys. Pyrin strukturoimaan sovelluksen kuitenkin niin, että näiden lisääminen olisi mahdollisimman suoraviivaista. Ominaisuudet, kuten 
+Ohjelma on testattu suurilta osin käsin. Testit olisi automatisoitavissa esimerkiksi Cypressin avulla, ja varmasti olisikin yksi seuraavista kehityskohteista.
 
-## React Compiler
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+# Asennusohje
 
-## Expanding the Oxlint configuration
+1. Kopioi koodi ja siirry projektikansioon:
+  git clone https://github.com/vornsami/vuoronhallinta.git
+  cd vuoronhallinta
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+2. Asenna riippuvuudet:
+   npm install
+   
+3. Kehityspalvelimen suoritus:
+  npm run dev
+
+4. Tuotantoversion tekeminen:
+   npm run build
+
+  Tuotantoversion voi suorittaa paikallisesti komennolla:
+  npm run preview
