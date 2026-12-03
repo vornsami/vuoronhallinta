@@ -13,17 +13,23 @@ Ohjelma on testattu suurilta osin käsin. Testit olisi automatisoitavissa esimer
 # Asennusohje
 
 1. Kopioi koodi ja siirry projektikansioon:
-  git clone https://github.com/vornsami/vuoronhallinta.git
-  cd vuoronhallinta
+  
+   git clone https://github.com/vornsami/vuoronhallinta.git
+  
+   cd vuoronhallinta
 
-2. Asenna riippuvuudet:
+3. Asenna riippuvuudet:
+   
    npm install
    
-3. Kehityspalvelimen suoritus:
-  npm run dev
+5. Kehityspalvelimen suoritus:
+  
+   npm run dev
 
-4. Tuotantoversion tekeminen:
+8. Tuotantoversion tekeminen:
+   
    npm run build
 
   Tuotantoversion voi suorittaa paikallisesti komennolla:
+  
   npm run preview
