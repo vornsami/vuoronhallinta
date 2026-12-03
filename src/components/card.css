@@ -1,0 +1,52 @@
+.base-card {
+  background: var(--card-background, white);
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  padding: 8px 12px;
+  gap: 6px;
+  display: flex;
+  flex-direction: column;
+}
+
+.card-header,
+.card-footer {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  align-items: center;
+}
+
+.card-header > :nth-child(2),
+.card-footer > :nth-child(2) {
+  text-align: center;
+}
+
+.card-header > :nth-child(3),
+.card-footer > :nth-child(3) {
+  text-align: right;
+}
+
+.card-content {
+  flex: 1;
+}
+.base-card {
+  position: relative;
+}
+
+.card-action {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  border: none;
+  background: transparent;
+  font-size: 24px;
+  cursor: pointer;
+  z-index: 1;
+}
+
+.card-action-left {
+  left: 8px;
+}
+
+.card-action-right {
+  right: 8px;
+}
